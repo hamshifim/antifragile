@@ -5,6 +5,8 @@ specific to configuration, scripting, testing, or agent/operator communication.
 
 ## Routing
 
+- [External Projects](SKILL_EXTERNAL_PROJECTS.md): project job definitions, context selection and module-owned execution.
+
 - [Scope Guidelines](SKILL_SCOPE_GUIDELINES.md): domain jurisdiction, boundary
   preservation, and scope-creep control.
 - [Einstein Simplicity](SKILL_EINSTEIN_SIMPLICITY.md): thin outer layers,

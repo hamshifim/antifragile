@@ -21,6 +21,9 @@ mitigations as described in Foundations.
 1.2. **[Pattern Walker Skills](../../skills/pattern-walker/MASTER_SKILLS.md)**
    *Scope:* Pattern Walker-specific overlay skills for reverse API servers, metadata-driven clients, and revival workflows, inheriting Wielder/Antifragile doctrine instead of duplicating it.
 
+1.3. **[External Projects](../../skills/wielder/architecture_skills/SKILL_EXTERNAL_PROJECTS.md)**
+   *Scope:* Project-owned HOCON jobs, selection through context conf, and the boundary between project scripts and reusable module logic.
+
 2. **[Wielder Ecosystem Guidelines](../../skills/wielder/config_skills/SKILL_ECOSYSTEM_GUIDELINES.md)**
    *Scope:* Multi-surface ecosystem topology, app-vs-deployment semantics, core-union ecosystem family contracts, thin phenotype overlays, dependency routing, concrete bootable ecosystems, and local WSL GPU cluster surface choices.
 
