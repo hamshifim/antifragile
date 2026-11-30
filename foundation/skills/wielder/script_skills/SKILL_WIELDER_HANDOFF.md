@@ -31,6 +31,11 @@ Do not hand off a loose shell ritual. Hand off:
 
 Commands shown to the operator must be root-safe and current-directory agnostic.
 
+Distinguish **the executable** from **the data it uses**. The checkout-rooted
+command below locates a script; it is not a convention for locating bucket
+objects. Describe inputs and outputs using the configured bucket binding and
+relative key, as specified in [Strict FS Agnosticism](../data_skills/SKILL_STRICT_FS_AGNOSTICISM.md).
+
 - Use absolute script paths rooted at the shared checkout, for example:
   ```bash
   <workspace>/workflow-wielder/src/workspace_wielder/deploy/apps/wgit_toolbox/wield/wgit_toolbox_branch_all_around.py -es wgit_toolbox -st dev -w plan

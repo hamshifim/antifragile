@@ -62,6 +62,16 @@ Keep these independent storage dimensions beside `storage_role`:
 
 ## Required Practice
 
+- Use the same storage identity in code **and in communication**. In prompts,
+  examples, notebook instructions and handoffs, name the existing configuration
+  key that selects the bucket and give the bucket-relative object key (or prefix).
+  For example: “bucket: configured by `biochem_data_bucket`; object key:
+  `transcriptomics/analysis/example/v1/report.json`.” Use the actual binding
+  for the app. At runtime resolve it for the selected ecosystem and use its
+  storage accessor. Do not substitute a workstation mount, a literal dev bucket
+  name or a provider URI as the portable instruction. A resolved location can
+  be reported separately as an observation about a particular run.
+
 - Keep durable config leaves and test fixtures in key vocabulary: `bucket`,
   `object_key`, `base_key`, `artifact_subkey`, `table_key`, `output_key`.
 - Validate versioned storage contracts strictly before side effects. Unknown
