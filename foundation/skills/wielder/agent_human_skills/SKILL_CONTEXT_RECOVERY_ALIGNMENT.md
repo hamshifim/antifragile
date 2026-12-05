@@ -25,6 +25,10 @@ Do not infer intent from commit subjects alone when the current diff disagrees.
 
 ## Resuming
 
+When resuming infrastructure work, recover the plan's reuse decision and
+verify its linked caller before adding a wrapper. If that decision is missing,
+follow the [initiation reuse check](SKILL_CONTEXT_INITIATION_ALIGNMENT.md#proportional-orientation).
+
 When the user's instruction and current evidence establish the goal and scope,
 continue within that authorization. Compaction or a restart does not by itself
 require a new approval round.

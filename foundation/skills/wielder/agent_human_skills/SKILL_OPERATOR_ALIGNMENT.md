@@ -1,5 +1,5 @@
 ---
-description: Convert repeated operator corrections and repository evidence into durable doctrine, names, config, tests, and task handoffs.
+description: Align with the operator before changing what a test can establish, and turn settled corrections into durable project guidance.
 ---
 
 
@@ -18,6 +18,17 @@ and system architecture concerns. Once a correction survives that pressure
 test, promote it into durable project artifacts.
 
 ## Alignment Loop
+
+Before changing the agreed data source, question, or success criterion, explain
+the choice in plain language: “You asked for X. I suggest Y because __. A
+successful Y would show __, but would not tell us __.” Ask before implementing
+the change. Routine implementation choices that preserve the agreed test can
+proceed without a checkpoint.
+
+For example, “a small sample **from the dataset**” specifies both size and
+source. A synthetic fixture can be a useful additional regression test. If you
+propose making it the first operator-facing run, ask first; report its result
+separately and keep the real-sample run open until it actually passes.
 
 1. Inspect first.
    - Read the relevant config, scripts, docs, tests, and task markdown before

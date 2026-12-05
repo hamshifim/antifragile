@@ -15,6 +15,11 @@ Use this skill when creating, refactoring, or reviewing a Wielder-managed servic
 - Do not create service deployment doctrine for one-off leaf scripts that have no durable image, runtime, or operator lifecycle.
 - Do not hide missing framework capability behind app-specific boilerplate. If several services need the same deploy mechanics, improve the local deploy wrapper pattern first; only change Wielder core after explicit architectural review.
 
+## Working examples
+
+- **A pod needs to read or write local files.** Trace Pattern Walker's [read-only input binding](../../../../../culture-wielder/conf/ecosystem/wrapper/local_transcriptomics_pattern_walker/ecosystem_manifest.conf) to the [server workload](../../../../../culture-wielder/src/culture_wielder/deploy/apps/pattern_walker/server/conf/pattern_walker_server-deploy.conf). For writable local buckets, trace the [MMseqs2 binding](../../../../../biocontext-wielder/conf/ecosystem/domain/msa/mmseq2/ecosystem_manifest.conf) to the [StatefulSet](../../../../../biocontext-wielder/src/biocontext_wielder/deploy/apps/msa/mmseq2/mmseq2/conf/mmseq2-statefulset.conf). The ecosystem supplies the storage; the workload consumes the declared volumes and mounts.
+- **A workflow needs a local cluster.** Trace [Pattern Walker’s provisioning stage](../../../../../culture-wielder/src/culture_wielder/deploy/apps/pattern_walker/wield/pattern_walker_wielder.py) to the [resource workflow](../../../../../biocontext-wielder/src/biocontext_wielder/deploy/apps/resource_workflow/wield/resource_workflow.py). Delegate the lifecycle rather than issuing cluster commands in the consuming app.
+
 ## Naming Contract
 
 - Use `<service_name>_image.py` for the image surface.

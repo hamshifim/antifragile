@@ -24,6 +24,12 @@ Do not infer the active ecosystem or context from a directory name.
 
 ## Proportional orientation
 
+Before proposing an infrastructure wrapper, trace the closest working caller
+from configuration to execution. Start with the operator's example when one
+is named. In the plan, name what will be reused, who owns it, and the specific
+operation it cannot express, if any. For workload mounts and provisioning,
+see the [deployment examples](../script_skills/SKILL_SERVICE_DEPLOYMENT_GUIDELINES.md#working-examples).
+
 A known checkout and a clear continuation usually need a fresh status check and
 inspection of the relevant files, not a repeated tour of the repository.
 Use existing context to locate evidence; verify facts that may have changed.
