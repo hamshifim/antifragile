@@ -6,6 +6,8 @@ scripting, testing, notebooks, versioning, recovery, or deployment. These local
 skills specialize that doctrine for the Pattern Walker reverse API, client, and
 revival workflow.
 
+For dataset descriptions and interactive explanations, see [Dataset Explanation](../wielder/utility_skills/SKILL_DATASET_EXPLANATION.md).
+
 ## Inherited Doctrine
 
 Read these upstream skills when they apply:

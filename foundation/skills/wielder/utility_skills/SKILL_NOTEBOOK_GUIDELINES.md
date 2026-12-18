@@ -4,6 +4,8 @@ description: Interactive Exploration & Jupyter Notebook Standards
 
  Jupyter Notebooks & Data Exploration
 
+For dataset descriptions and interactive explanations, see [Dataset Explanation](SKILL_DATASET_EXPLANATION.md).
+
 Read [Information Presentation](SKILL_INFORMATION_PRESENTATION.md) when creating
 or revising reader-facing explanations, tables, plots, titles or interpretations.
 It owns the shared communication principles; this skill owns notebook mechanics.

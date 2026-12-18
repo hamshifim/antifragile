@@ -6,6 +6,8 @@ description: Wielder doctrine for raw-to-harmonized data shape, key lineage, hyd
 
 # Harmonization Guidelines
 
+For dataset descriptions and interactive explanations, see [Dataset Explanation](../utility_skills/SKILL_DATASET_EXPLANATION.md).
+
 Use this skill when designing, implementing, reviewing, or testing raw artifact
 discovery, native result indexing, comparable harmonized records, table schemas,
 Spark writes, plan/apply key lineage, or harmonization notebooks.

@@ -8,6 +8,9 @@ mitigations as described in Foundations.
 
 ## Defined Engineering Skills
 
+- **[Dataset Explanation](../../skills/wielder/utility_skills/SKILL_DATASET_EXPLANATION.md)**
+  Strongly recommended for dataset introductions, expandable concepts and interpretation of plots.
+
 - **[Information Presentation](../../skills/wielder/utility_skills/SKILL_INFORMATION_PRESENTATION.md)**
   *Scope:* Shared scientific explanations, terminology, overview/detail ordering,
   honest evidence coverage and readable views for notebooks and Pattern Walker.

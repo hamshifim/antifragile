@@ -7,6 +7,8 @@ description: Build, review, and revive Pattern Walker reverse API servers that e
 Use this skill when designing, implementing, or reviewing a server that presents
 domain data through the Pattern Walker protocol.
 
+For dataset descriptions and interactive explanations, see [Dataset Explanation](../wielder/utility_skills/SKILL_DATASET_EXPLANATION.md).
+
 ## Inherit First
 
 Load the relevant upstream Antifragile skills before applying this one:
@@ -151,3 +153,12 @@ source tables required by the new materialization do not exist or are stale.
    stream evidence.
 8. Verify a real client can discover terminology, layers, and streams without
    domain-specific edits.
+
+## Dataset roots
+
+For independently updatable explanations, offer one stable bucket key per
+dataset. Publish referenced content first and the bounded root last. The root
+identifies the node, its outbound edges and the scientific source it describes.
+A lazy check reads this root alone. Validate collection identity and source
+compatibility before returning a replacement explanation. Keep domain HOCON
+includes on the authoring side, with resolved content available to any reader.

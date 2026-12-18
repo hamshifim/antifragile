@@ -1,0 +1,75 @@
+---
+description: Strongly recommended when describing a dataset, plot or interactive scene for people or agents. Use to plan a concise opening and progressively reveal sources, methods and interpretation.
+---
+
+# Dataset explanation
+
+The data owns its explanation. Put the meaning, purpose and evidence with the
+dataset so a new reader can understand it after the original software has gone.
+
+## Seven questions for the author
+
+Use these as prompts for judgment. Choose the order, emphasis and depth that
+serve this audience. A single sentence can answer several. There is no required
+section count, field list or publication gate.
+
+1. **What am I looking at?** Name the dataset and the unit behind a point,
+   row or edge. Explain consequential axes, encodings and units.
+2. **Why was this created?** Recover the original question and intended use.
+   Distinguish that intent from a later analyst's question.
+3. **Where did it come from?** Identify source data, populations, acquisition
+   and selection. Make it easy to inspect an original source.
+4. **How was it produced?** Trace the transformations that change meaning.
+   Explain the choice of algorithm, its inputs and what it retains or loses.
+5. **What does it reveal?** Describe what a reader can observe or measure.
+6. **What does it mean?** Attribute the interpretation. Place uncertainty and
+   plausible alternatives beside the conclusion they qualify.
+7. **What else is related?** Offer a useful comparison, next view or evidence
+   trail. Say what connects them and what makes the comparison meaningful.
+
+## Give the reader a way in
+
+Lead with the datasets and a concrete reason to look. Keep the opening small
+enough to remember while inspecting the view. Introduce a caveat when it changes
+how someone reads a claim. Preserve critical qualifications even in a short view.
+If the original intent is unknown, leave it open rather than reconstructing it
+from the result.
+
+Make important terms, sources and transformations clickable where possible.
+Offer a short definition, then the role in this dataset, then deeper evidence.
+Let people expand one idea without losing their place. A text-only reader can
+follow the same named references. Keep observations separate from interpretation.
+
+Prefer existing dataset-owned information blocks. Use HOCON references for
+shared concepts and local blocks for experiment-specific decisions. Publish
+the resolved explanation with the data, retaining identifiers and provenance.
+A notebook or viewer can render the same information without owning the prose.
+Check that links resolve, that the first view stands alone, and that a reader
+can trace an interpretation back to its evidence.
+
+## Examples
+
+- **Transcriptomics.** “Each point is a healthy blood cell. Do cells of the
+  same type group together across studies?” Expand a study for inclusion
+  criteria, scGPT for the model and its use here, or PCA for the projection.
+  A visible separation by study invites investigation of cohort and assay effects.
+- **Astronomy.** “Which stars appear close together in this patch of sky?”
+  Expand the catalog for selection criteria and the projection for angular
+  coordinates. At the point of interpreting proximity, offer distance estimates
+  and uncertainty to assess physical association.
+
+For layout and evidence presentation see [Information Presentation](SKILL_INFORMATION_PRESENTATION.md).
+
+## Keep reuse local and shallow
+
+For a domain with several datasets, prefer one domain-owned `concepts.conf`
+and a small `datasets/<id>.conf` per dataset. Each child can start with
+`include required(file("../concepts.conf"))`. Use HOCON substitutions for
+common definitions and explain the specific choice or interpretation locally.
+Avoid sibling includes, chains of concept libraries and dependencies on another
+domain. Repeating a definition across domains can be simpler and more durable.
+
+Resolve the references during authoring or publication. Verify the resolved
+text, links and nested concepts in the stored output. The published explanation
+should travel with the data even where HOCON sources are unavailable. A single
+file can still be the clearest form for a small dataset.

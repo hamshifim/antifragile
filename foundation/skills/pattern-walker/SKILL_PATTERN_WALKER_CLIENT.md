@@ -7,6 +7,8 @@ description: Build, review, and revive Pattern Walker clients that consume serve
 Use this skill when working on a Pattern Walker browser client, stream consumer,
 or client-side configuration bridge.
 
+For dataset descriptions and interactive explanations, see [Dataset Explanation](../wielder/utility_skills/SKILL_DATASET_EXPLANATION.md).
+
 ## Inherit First
 
 Load the upstream Antifragile skills for epigenetic config, configuration,
@@ -103,3 +105,12 @@ without the conversation that produced it.
    browser is rendering.
 7. Use browser verification for console errors, blank canvases, layout overlap,
    and stream-driven controls when frontend behavior changed.
+
+## Lazy dataset information
+
+When a collection advertises an information endpoint, prefer the existing ⓘ
+panel. Show accepted information immediately, check only the current root on
+open, and offer Refresh inside the panel only when its token differs. Keep the
+working view on failure. Avoid background polling, recursive graph checks and
+silent replacement of scientific data. Datasets without this capability keep
+their existing scene explanation.

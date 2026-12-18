@@ -9,6 +9,8 @@ The reader is a capable collaborator moving at a higher level than the computati
 Make the evidence understandable without requiring them to inherit the agent's
 working context. Concise means removing repetition, not omitting definitions.
 
+For dataset descriptions and interactive explanations, see [Dataset Explanation](SKILL_DATASET_EXPLANATION.md).
+
 ## Reuse before redesign
 
 Inspect existing views, evaluation notebooks, shared renderers and source artifacts
