@@ -107,6 +107,9 @@ mitigations as described in Foundations.
 17.1. **[Wielder App Form](../../skills/wielder/architecture_skills/SKILL_WIELDER_APP_FORM.md)**
    *Scope:* Architectural form doctrine for Wielder apps as domain or subdomain functionality expressed into ecosystem phenotypes through modes, including service, Spark, ingestion, harmonization, materialization, aggregate reactive step mixes, source-transform-sink pipeline form, minimal app config, core ecosystem contracts, aggregated workflows, and thin surface wrappers.
 
+17.2. **[Wielder App Creation](../../skills/wielder/architecture_skills/SKILL_WIELDER_APP_CREATION.md)**
+   *Scope:* Create an app or add a placement using a working app as a slate. Trace config inheritance, reuse deployment machinery and prove lifecycle compatibility across contexts.
+
 18. **[Naming Doctrine](../../skills/wielder/utility_skills/SKILL_NAMING_GUIDELINES.md)**
    *Scope:* Cohesive names, visible side effects, consequential state distinctions and safe API renames.
 

@@ -10,6 +10,8 @@ The app owns the functionality. The Wielder owns everything needed for that func
 
 Runtime surfaces such as Kubernetes, Docker, notebooks, CLIs, and service wrappers are phenotypes. The app is the durable functionality that can be expressed into those phenotypes through the Wielder mode layer and its guidelines.
 
+For a new app or placement, use [Wielder App Creation](SKILL_WIELDER_APP_CREATION.md) to select and adapt a working reference.
+
 ## Core Form
 
 ```text

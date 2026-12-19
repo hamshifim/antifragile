@@ -12,6 +12,7 @@ specific to configuration, scripting, testing, or agent/operator communication.
 - [Einstein Simplicity](SKILL_EINSTEIN_SIMPLICITY.md): thin outer layers,
   boundary-local branching, responsible-layer ownership, and abstraction
   restraint.
+- [Wielder App Creation](SKILL_WIELDER_APP_CREATION.md) selects a working app as a slate and verifies the resulting configuration and lifecycle.
 - [Wielder App Form](SKILL_WIELDER_APP_FORM.md): apps as domain
   functionality expressed into ecosystem phenotypes through Wielder modes,
   including service, Spark, ingestion, harmonization, materialization,
