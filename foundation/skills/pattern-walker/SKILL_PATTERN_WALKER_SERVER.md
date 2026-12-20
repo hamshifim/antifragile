@@ -46,6 +46,41 @@ Servers should validate metadata with the `pattern-walker-lib` protocol models,
 serve stream payloads in documented binary formats, and keep topology,
 trajectory, visuals, and layers as separate concerns.
 
+## Serving datasets through shared capabilities
+
+**The dataset declares capabilities. The server implements them.** Aim for
+new datasets to work with the shared server through data and configuration
+alone. Treat this as a design direction. Check which contracts and handlers
+exist before promising support.
+
+Keep scientific preparation in the domain. Publish self-contained serving
+artifacts with their metadata, provenance and inputs for interactive operations.
+For example, a density scene needs coordinates, category memberships and
+aggregation rules so the server can recompute filtered boxes, expand them and
+inspect their contents. A snapshot of the initial boxes covers only that view.
+
+Prefer a thin executable around reusable handlers in `pattern-walker-lib`.
+When adding a dataset, work through these options in order.
+
+1. **Declare** an existing capability and supply the data its contract requires.
+2. **Compose** existing capabilities through configuration, such as filtering,
+   density and sparse composition over the same observations.
+3. **Extend** only for a genuinely new operation. Isolate it in an optional
+   plugin selected by the server operator. Datasets reference advertised IDs
+   and never supply executable code. Promote broadly useful operations into
+   the shared library once their semantics are clear.
+
+Prefer independent capability versions where behavior evolves separately.
+Use compatible additions within a version and introduce a new version for
+breaking changes. Validate required capabilities before serving a dataset.
+Identify unsupported requirements by dataset, capability and version.
+Advertise only available optional operations. Preserve working datasets
+when an unrelated capability changes.
+
+For public releases, test the exported artifacts with the shared runtime in
+a clean environment without private domain packages. Exercise the advertised
+interactions and replay an older compatible dataset alongside the new one.
+
 ## Wieldering Way
 
 Prefer a versioned HOCON contract consumed by `pattern-walker-lib` Pydantic
