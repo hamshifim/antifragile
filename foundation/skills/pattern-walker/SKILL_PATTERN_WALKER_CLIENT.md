@@ -80,6 +80,20 @@ without the conversation that produced it.
 - Keep the client dense and useful: it traverses, compares, filters, and renders
   what the reverse API advertises.
 
+## Inspecting categorical data
+
+- Lead with observed categories, usually ordered by decreasing share. Keep
+  meaningful zeros visible and label unknown observations explicitly.
+- Give each category a row and each metric a consistent place. On narrow
+  panels, stack labeled values or use aligned columns. Keep comparable
+  values visible together even when one has more digits than another.
+- Use disclosure for secondary dimensions, absent categories and rendering
+  details. List absent names individually on expansion. Derive them locally
+  when the dictionary and omission semantics support it.
+- Check the narrow panel with long labels, different digit counts and empty
+  selections. Compare dense and sparse results for displayed values, geometry
+  and picking. Measure client memory, decoding and rendering on the same inputs.
+
 ## Antipatterns
 
 - Hardcoding biology, astronomy, or other domain terms in generic client code.

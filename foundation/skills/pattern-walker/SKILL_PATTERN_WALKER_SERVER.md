@@ -122,6 +122,22 @@ source tables required by the new materialization do not exist or are stale.
 - Maintain a small `tests/TESTS.md` or equivalent index for live Pattern Walker
   surfaces when the server owns data-seeding entry scripts.
 
+## Sparse categorical data
+
+- Measure how many categories occur per group across representative scenes
+  and filters. Prefer sparse encoding when it reduces total cost. Dense
+  buffers can be more efficient for small or frequently populated palettes.
+- Define what omission means. Preserve measured zeros, unknown observations
+  and any distinction between missing data and a confirmed absence.
+- Where practical, aggregate observed pairs directly and share one dictionary
+  of IDs, labels and colors. Send each measure once. Derive percentages only
+  when the weighting and denominator are known.
+- Preserve compatibility through optional encoding negotiation and separate
+  cache keys. Compare counts, weighted shares and identities across formats
+  for filtered, expanded and empty results. Measure computation, peak memory,
+  cached bytes and transfer size on identical requests. Check storage and read
+  costs when the representation is persisted.
+
 ## Antipatterns
 
 - Domain repos synthesizing generic Pattern Walker descriptors in script code.
