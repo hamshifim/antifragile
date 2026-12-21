@@ -47,6 +47,27 @@ A notebook or viewer can render the same information without owning the prose.
 Check that links resolve, that the first view stands alone, and that a reader
 can trace an interpretation back to its evidence.
 
+## Use the title to orient both newcomers and experts
+
+A useful starting pattern is **Subject · Scientific intent with Method**.
+Choose the shortest wording that tells a newcomer what is being investigated
+and lets an expert recognize the experiment. Use the method when it helps
+distinguish related views. A familiar acronym can earn its place there if
+readers can expand it nearby. Name the aim of an exploratory analysis without
+implying it succeeded.
+
+For example, use **Healthy Blood · Cross-Study Alignment with Seurat CCA**
+alongside **Healthy Blood · Cross-Study Comparison Before Alignment**.
+Keep the shared subject stable. In the alignment subtitle, let readers open
+**Seurat CCA** to learn what canonical correlation analysis does here and
+**k = 5** to learn how many neighbors were searched for each anchor.
+Keep the parameter visible so readers can distinguish runs sharing a title.
+
+Review sibling scenes together. Can someone tell what changed between them
+from the title and subtitle alone? Check that the words still fit when the
+projection, color or unit changes. A simple subject or a direct question may
+work better when the method adds little.
+
 ## Examples
 
 - **Transcriptomics.** “Each point is a healthy blood cell. Do cells of the
