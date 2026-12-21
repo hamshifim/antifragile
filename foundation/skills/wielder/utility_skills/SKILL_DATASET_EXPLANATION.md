@@ -68,6 +68,24 @@ from the title and subtitle alone? Check that the words still fit when the
 projection, color or unit changes. A simple subject or a direct question may
 work better when the method adds little.
 
+## Name the active view
+
+Keep the scientific question in the title. Let the subtitle identify what is
+represented, the unit being counted or summarized, and the active comparison.
+Use the legend to explain how to read color, area and brightness. Keep the
+measurement definition, weighting, evidence and interpretation in Information.
+
+For example, **Cell density · Composition by study** can become
+**Cell density · Composition by cell type**. Explain whether density counts
+cells per box or averages each donor’s percentage. If brightness also encodes
+density, show that choice beside the scale. Give each composition its dimension
+so readers can distinguish views even when the legend is closed.
+
+Prefer one dataset-owned vocabulary for the visible choices, subtitle,
+information, saved views and agent responses. Check a dimension change, a
+change of representation and a return visit. Remove terms that no longer
+apply and preserve the scientific context.
+
 ## Examples
 
 - **Transcriptomics.** “Each point is a healthy blood cell. Do cells of the
