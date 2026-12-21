@@ -1,11 +1,30 @@
 ---
-description: Strongly recommended when describing a dataset, plot or interactive scene for people or agents. Use to plan a concise opening and progressively reveal sources, methods and interpretation.
+description: Strongly recommended when describing a domain, dataset, plot or interactive scene for people or agents. Use to plan a concise opening and progressively reveal sources, methods and interpretation.
 ---
 
 # Dataset explanation
 
 The data owns its explanation. Put the meaning, purpose and evidence with the
 dataset so a new reader can understand it after the original software has gone.
+
+## Introduce a domain in two layers
+
+Start with the enduring question that connects the datasets. Name the phenomena
+and the scales at which people study them. A newcomer should be able to tell
+what belongs in this domain even as the catalog changes.
+
+Follow with the current emphasis. Name the populations, observations and methods
+a visitor can explore today. Draw this from the catalog as a whole and revisit
+it as coverage changes. Give the domain its own introduction so switching the
+default dataset leaves the scope intact.
+
+Use a few expandable questions to connect the motivation to specific available
+comparisons. Distinguish direct measurements from mechanisms the observations
+might suggest. For instance, gene expression can be studied in cells, tissues
+and whole organisms even when today's catalog focuses on blood immune cells.
+
+Check both layers against the map preview, information panel and agent response.
+Can readers tell what the domain covers and what they can actually open?
 
 ## Seven questions for the author
 
