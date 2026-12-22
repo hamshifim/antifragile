@@ -39,6 +39,9 @@ mitigations as described in Foundations.
 5. **[Wielder Scripting & Evaluation Skills](../../skills/wielder/script_skills/SKILL_WIELDER_SCRIPTS.md)**
    *Scope:* Thin Wielder orchestration scripts, configuration-driven filesystem operations, local action discipline, long-running handoffs, and backend CLI configuration from resolved HOCON.
 
+5.0. **[Thermal Telemetry](../../skills/wielder/utility_skills/SKILL_THERMAL_TELEMETRY.md)**
+   *Scope:* Thermal provider selection, hardware validation, adaptive pacing and worker leases.
+
 5.1. **[Capability Surface Extraction](../../skills/wielder/utility_skills/SKILL_CAPABILITY_SURFACE_EXTRACTION.md)**
    *Scope:* Deriving the fullest honest operator-facing capability surface from an app, model, service, or module through typed contracts, config-owned defaults, shared projections, lifecycle events, artifact access, and validation ladders.
 
