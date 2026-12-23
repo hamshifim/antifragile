@@ -72,7 +72,9 @@ A useful starting pattern is **Subject · Scientific intent with Method**.
 Choose the shortest wording that tells a newcomer what is being investigated
 and lets an expert recognize the experiment. Use the method when it helps
 distinguish related views. A familiar acronym can earn its place there if
-readers can expand it nearby. Name the aim of an exploratory analysis without
+the adjacent subtitle spells it out in parentheses. In each independently
+readable explanation, repeat the expansion on first use. Reserve clickable
+definitions for deeper context. Name the aim of an exploratory analysis without
 implying it succeeded.
 
 For example, use **Healthy Blood · Cross-Study Alignment with Seurat CCA**

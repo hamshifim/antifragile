@@ -24,9 +24,8 @@ when mapping source records into common tables.
   local previews under one documented ignored location, preserving filenames
   and working relative links. Experiment products still use configured buckets.
 - Include back-navigation to the overview and cross-source inventory.
-- In Windows/WSL handoffs, provide a clickable link **and a visible copyable WSL
-  path**. Identify whether it opens a template or an executed result. Never make
-  the operator discover a path by hovering or infer which copy is authoritative.
+- For Windows delivery, follow [VS Code on WSL](SKILL_NOTEBOOK_GUIDELINES.md#vs-code-on-wsl).
+  Identify the executed overview and link directly to requested notebooks.
 - Before handoff, execute changed notebooks against real evidence, inspect their
   rendered tables, check navigation targets, and report untested source notebooks.
 - Source overviews should not trigger expensive searches or downloads. Expose

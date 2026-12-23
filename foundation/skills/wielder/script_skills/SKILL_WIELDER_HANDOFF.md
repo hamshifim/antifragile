@@ -136,6 +136,13 @@ Examples:
 If a required config leaf is missing, the entrypoint should fail closed with a
 message that names the missing key and the expected context-pack location.
 
+## Notebook results
+
+For a link-only request, return just the clickable notebook link.
+For a full workflow handoff with an executed WSL notebook, accompany its bucket and key with
+a direct [VS Code on WSL](../utility_skills/SKILL_NOTEBOOK_GUIDELINES.md#vs-code-on-wsl)
+link. The editor URI needs the resolved Linux path. Keep shell commands portable.
+
 ## Plan, Apply, And Delete Handoffs
 
 Prefer `-w plan` as the handoff verification surface. It should inspect and

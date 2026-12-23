@@ -5,11 +5,18 @@ description: Present scientific evidence clearly in notebooks and Pattern Walker
 
 # Information Presentation
 
-The reader is a capable collaborator moving at a higher level than the computation.
-Make the evidence understandable without requiring them to inherit the agent's
-working context. Concise means removing repetition, not omitting definitions.
+**Assume intelligence. Explain the domain knowledge.** Start with what the
+reader can observe and why it matters. Introduce the specialist term after
+the idea. Expanding an acronym alone rarely explains a measurement.
+
+When a tool estimates something indirectly, give a concrete example of how
+an observation becomes a number. Explain what a threshold selects and what
+conclusion the evidence warrants. Check whether a newcomer could explain
+one row in their own words.
 
 For dataset descriptions and interactive explanations, see [Dataset Explanation](SKILL_DATASET_EXPLANATION.md).
+
+Introduce the observation before asking what might explain it. Name both quantities and the direction of change so a reader can follow the question without earlier conversation. Size alone establishes neither statistical significance nor a departure from typical variation.
 
 ## Reuse before redesign
 
@@ -53,7 +60,11 @@ easier computation or silently narrow the population, dimensions or history.
 - Define split and fold locally: a split assigns donors to training/validation/
   evaluation; a fold repeats an explicitly described assignment. Folds are not
   cell types unless the method actually defines them that way.
-- Explain acronyms on first use and give the practical meaning. Keep equations
+- For every share, percentage or ratio, name the denominator and its scope. When comparing two percentages, explain what each total counts.
+- Expand acronyms in parentheses immediately after their first use in each
+  independently readable block. Explain what the term means in context.
+  For example, “TPM (transcripts per million) adjusts for transcript length
+  and expresses abundance relative to the whole library.” Keep equations
   and implementation detail available below the essential explanation.
 - Disambiguate terms that invite a wrong mental model: a baseline predictor is
   not a healthy reference; a gene present in the matrix is not necessarily

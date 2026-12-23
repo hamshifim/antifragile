@@ -16,11 +16,13 @@ relying on explanations preserved only in the chat.
 
 - **Explore Intent**: In `explore/`-style notebook spaces, notebooks primarily exist for curiosity, analysis, and QA. They are allowed to be WET and investigative; the goal is to make real artifacts and behaviors legible, not to force exploratory work into production-shaped abstractions.
 - **Notebook Placement**: Exploration notebooks belong under the repository's `explore/` tree, not inside production app modules. Keep production app directories for reusable code, configs, tests, and docs.
-- **Versioned Template → Experiment WET Copy**: When the same analysis shape applies to multiple experiments, keep one generic notebook template under the versioned `explore/` tree; a companion script is optional. Materialize each experiment as a WET copy beneath that experiment's configured bucket/key analysis path. Start from the versioned template; do not independently reinvent an experiment notebook. Change only the experiment selectors, human-readable source/cohort labels, and genuinely experiment-specific explanatory text. When work on a WET copy reveals a reusable improvement, update the versioned source in the same scope and rematerialize both notebooks. Keep their cell topology aligned unless the experiment truly requires additional evidence.
-- **Antifragile Template Evolution**: Before creating or substantially changing a reusable notebook, read [Antifragile Notebook Template Evolution](SKILL_NOTEBOOK_TEMPLATE_EVOLUTION.md). Inventory existing templates and WET copies, reuse the closest scientifically compatible form, promote reusable improvements back to the versioned source, and add a distinct template variant when the question or frozen-evidence contract genuinely differs.
+- **Template and experiment ownership**. Follow [Antifragile Notebook Template Evolution](SKILL_NOTEBOOK_TEMPLATE_EVOLUTION.md) before creating or changing a reusable notebook. Keep the template in versioned `explore/`, study choices in the external project and executed copies under the dataset key.
 - **Topical Organization Guideline**: Within `explore/`, prefer grouping by topic or investigation surface such as `model_runtime/exploration/` or `data_preparation/search/` rather than by production app module. Treat this as a lightweight guideline for readability, not a rule that should slow down or block exploration.
 - **Naming**: Do not include `wet` or `notebook` in notebook filenames. Notebooks in `explore/` are already allowed to be WET and the `.ipynb` extension already says notebook.
 - **Reader-First Opening**: Open every notebook with a Markdown explanation cell before imports. Give the reader the title, dataset or subject, question, concise method, and important interpretation boundary before exposing implementation. Keep historical decision rationale in the experiment or study document unless it is necessary to interpret a displayed result.
+- **Explain the idea before the label**. Assume intelligence and explain the domain knowledge. Before each output, show how an observation becomes a value. Give one concrete example when a count is estimated or shared. Name what each column counts, explain the cutoff and distinguish estimates from direct observations. A reader should be able to interpret one row without scrolling.
+- **Acronyms in each block**. Assume the reader scrolled directly to this block. Expand each acronym on first use here, even if defined earlier or in the glossary. For a table or figure, include terms from its labels and legend in the immediately preceding explanation, e.g. “TPM (transcripts per million)”. Use the short form for the rest of this block. Check each block with the preceding content out of view.
+- **Transcriptomics tables**. Wherever readers see a gene column, put a short description beside it. Prefer a shared, species-specific reference pinned in notebook provenance. Match by stable gene identifier, using an exact unambiguous symbol only when the identifier is absent. Mark unresolved entries explicitly. Enrich after ranking, preserve all rows and values, and distinguish a gene’s general role from its interpretation in this experiment. For human tables in BioContext, load `GeneDescriptions` once from `biocontext_biochem.apps.transcriptomics.gene_descriptions` and call `enrich` on the display rows.
 - **Displaying DataFrames**: Always use a scrollable frame utility (e.g., `from wielder.visual.display import display_scrollable_dataframe`) instead of raw `.head()` or `.tail()`. This prevents IDE DOM thrashing.
 - **DataFrame Nomenclature**: Name Spark DataFrames with an `_sdf` suffix and pandas DataFrames with an `_df` suffix. When previewing Spark results interactively, create the Spark DataFrame first, then materialize only the first configured `N` rows into pandas and display that bounded pandas DataFrame with the scrollable frame utility.
 - **1 Display Per Cell**: A single code cell MUST NOT contain multiple visual output calls to avoid crashing the DOM.
@@ -49,3 +51,28 @@ relying on explanations preserved only in the chat.
   4. Other external dependencies
   5. `wielder` ecosystem
   6. `workspace` ecosystem
+
+## VS Code on WSL
+
+For a local Windows handoff, link directly to each requested executed notebook.
+Label templates separately. Verify the distro and absolute Linux file path.
+When the user asks for a link, reply with just the clickable Markdown link.
+For siblings, use one link per file with its exact filename as the label.
+Include a separate path or command only when requested or troubleshooting.
+Render this example without the surrounding backticks.
+
+`[Open review.ipynb in VS Code](vscode://vscode-remote/wsl+Ubuntu/home/user/path/review.ipynb:1)`
+
+Encode path segments, preserve the slashes and keep the final `:1`. VS Code
+can otherwise interpret the path as a folder. Avoid UNC and `file://` links.
+If chat blocks the protocol, provide the equivalent Windows command with
+the actual target and no line suffix.
+
+```powershell
+code --reuse-window --file-uri 'vscode-remote://wsl+Ubuntu/home/user/path/review.ipynb'
+```
+
+Keep workstation links in the handoff. Use portable relative links inside
+the dataset and retain the configured bucket and key for provenance.
+When testing, verify the notebook title and WSL workspace before claiming
+it opened. Leave VS Code security prompts enabled.
