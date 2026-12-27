@@ -5,9 +5,8 @@ description: Present scientific evidence clearly in notebooks and Pattern Walker
 
 # Information Presentation
 
-**Assume intelligence. Explain the domain knowledge.** Start with what the
-reader can observe and why it matters. Introduce the specialist term after
-the idea. Expanding an acronym alone rarely explains a measurement.
+Use [Clarity and Concision](SKILL_CLARITY_AND_CONCISION.md) for the opening.
+Keep the measured result separate from its interpretation.
 
 When a tool estimates something indirectly, give a concrete example of how
 an observation becomes a number. Explain what a threshold selects and what
@@ -17,6 +16,28 @@ one row in their own words.
 For dataset descriptions and interactive explanations, see [Dataset Explanation](SKILL_DATASET_EXPLANATION.md).
 
 Introduce the observation before asking what might explain it. Name both quantities and the direction of change so a reader can follow the question without earlier conversation. Size alone establishes neither statistical significance nor a departure from typical variation.
+
+## Answer a follow-up with the evidence in view
+
+For a review of an earlier analysis, introduce the study material, the original
+measurement, who asked the follow-up and what decision it could inform. Say
+what the available evidence can answer and what context is still missing.
+
+Use numbered questions when readers will discuss answers individually. Keep
+each answer together in this order:
+
+1. Ask the question in the reader’s terms and give the direct finding.
+2. When a pattern matters, place a small legible plot beside the answer. Name
+   the unit, denominator, comparison and how to read the marks. Use text alone
+   for untested questions. Keep exact tables and methods in supporting evidence.
+3. Explain what the observation means for the decision and what it cannot
+   establish. For a trade-off, show how the outcome changes with the resource,
+   highlight a concrete choice and label estimates. Distinguish usage from
+   financial cost unless an applicable price is known.
+
+Follow the answers with specific requests for missing records, measurements
+or decisions. Connect each request to the uncertainty it would resolve.
+Check the compact view at reading size and reconcile it to the detailed data.
 
 ## Reuse before redesign
 
@@ -28,7 +49,8 @@ easier computation or silently narrow the population, dimensions or history.
 
 ## Explain from the question down
 
-- Establish a compact **context at a glance** before results: biological material,
+- Include only context that changes how to read the result in the opening.
+  Keep supporting details available below. Relevant context can include biological material,
   measured versus inferred representation, model and its training populations
   (or explicitly no model), preprocessing/harmonization, cohorts and their roles,
   and consequential sampling or feature restrictions. Distinguish populations
@@ -42,7 +64,7 @@ easier computation or silently narrow the population, dimensions or history.
   execution, not only in the final notebook. On revisiting, put the few facts
   needed to regain orientation first; keep hashes and detailed lineage below.
 - Give a short reading route when an investigation has several parts:
-  question → terms → available evidence → how to read it → interpretation →
+  question → comparison → measurement → finding → interpretation →
   next test. This is a reasoning order, not a mandatory set of headings.
   State the biological material and scope before discussing its implications.
 - State the question, what was measured, and how to read the view, in that order.
@@ -50,6 +72,12 @@ easier computation or silently narrow the population, dimensions or history.
   inputs it used, what it tried to predict or compare, how it was evaluated, and
   why it belongs here. “The previous prediction” or “as discussed” is not context
   for a new reader. Links provide depth; they do not replace this local introduction.
+- Make a compressed heading readable with its table. Replace “Half at ≥5”
+  with “How many genes have at least half their exon bases covered?” and
+  label the row “At least 5 fragments per base”. The number in each sample
+  column counts genes. Introduce the technical terms beside their meanings
+  when useful — fragments covering one base (depth) and the fraction of
+  bases reaching that depth (breadth).
 - Define a short term once, then use it consistently in titles, axes and prose.
   For example, define **Healthy Center** as the mean expression vector of the
   training healthy reference in the stated sex/cell-type group. Say whether cells
@@ -101,6 +129,19 @@ Introduce what one mark means and walk through one reading operation, then let
 the figure carry the detail. Keep the explanation adjacent and reuse its short
 terms in the title and axes. Simplicity should reduce reading effort, not erase
 distributional information or change the scientific question.
+
+## Check the evidence behind the explanation
+
+For parallel analyses, trace each branch to its input and reconcile its
+own totals. Subtracting one branch’s output from another can invent losses.
+Count distinct observations when records repeat. Separate exclusions,
+ambiguous matches and unexplained gaps. State any rules applied to an
+external reference. Distinguish model estimates from evidence that
+identifies a particular candidate.
+
+Summarize each sample before comparing samples. A claim that a value is
+unusual needs an appropriate reference population. Tie an open question
+to the observation that prompted it and the evidence that could resolve it.
 
 ## Describe separately from interpreting
 

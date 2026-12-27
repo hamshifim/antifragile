@@ -1,22 +1,25 @@
 ---
-description: Interactive Exploration & Jupyter Notebook Standards
+description: Create, reuse, execute and verify Jupyter notebooks, including study-specific copies of shared templates.
 ---
 
- Jupyter Notebooks & Data Exploration
+# Notebook Guidelines
+
+Apply [Clarity and Concision](SKILL_CLARITY_AND_CONCISION.md) to the
+opening question and the text above each result.
 
 For dataset descriptions and interactive explanations, see [Dataset Explanation](SKILL_DATASET_EXPLANATION.md).
 
 Read [Information Presentation](SKILL_INFORMATION_PRESENTATION.md) when creating
 or revising reader-facing explanations, tables, plots, titles or interpretations.
-It owns the shared communication principles; this skill owns notebook mechanics.
-Use its question-to-evidence reading order and return-reader check rather than
-relying on explanations preserved only in the chat.
+Use its question-to-evidence order and check that the result makes sense without the chat.
 
 [Read Strict FS Agnosticism](../data_skills/SKILL_STRICT_FS_AGNOSTICISM.md) when notebooks or companion scripts read, write, display, preview, or link bucket objects, table outputs, Spark artifacts, materializations, or provider URIs.
 
-- **Explore Intent**: In `explore/`-style notebook spaces, notebooks primarily exist for curiosity, analysis, and QA. They are allowed to be WET and investigative; the goal is to make real artifacts and behaviors legible, not to force exploratory work into production-shaped abstractions.
-- **Notebook Placement**: Exploration notebooks belong under the repository's `explore/` tree, not inside production app modules. Keep production app directories for reusable code, configs, tests, and docs.
-- **Template and experiment ownership**. Follow [Antifragile Notebook Template Evolution](SKILL_NOTEBOOK_TEMPLATE_EVOLUTION.md) before creating or changing a reusable notebook. Keep the template in versioned `explore/`, study choices in the external project and executed copies under the dataset key.
+For shared notebooks, start with [Reusable templates](#reusable-templates).
+
+## Notebook structure
+
+- **Exploration.** Keep investigative notebooks in the repository’s `explore/` tree. Put reusable calculations in the owning library.
 - **Topical Organization Guideline**: Within `explore/`, prefer grouping by topic or investigation surface such as `model_runtime/exploration/` or `data_preparation/search/` rather than by production app module. Treat this as a lightweight guideline for readability, not a rule that should slow down or block exploration.
 - **Naming**: Do not include `wet` or `notebook` in notebook filenames. Notebooks in `explore/` are already allowed to be WET and the `.ipynb` extension already says notebook.
 - **Reader-First Opening**: Open every notebook with a Markdown explanation cell before imports. Give the reader the title, dataset or subject, question, concise method, and important interpretation boundary before exposing implementation. Keep historical decision rationale in the experiment or study document unless it is necessary to interpret a displayed result.
@@ -51,6 +54,51 @@ relying on explanations preserved only in the chat.
   4. Other external dependencies
   5. `wielder` ecosystem
   6. `workspace` ecosystem
+
+## Reusable templates
+
+| Owner | Keep here |
+|---|---|
+| Codebase | Reusable calculations in the library and a notebook template in `explore/` |
+| [External project](../architecture_skills/SKILL_EXTERNAL_PROJECTS.md) | Study inputs, assumptions, settings and interpretation |
+| Dataset | Executed notebook, resolved explanations, results and provenance under the experiment key |
+
+For example, a new way to calculate coverage belongs in the library.
+The template explains the calculation. The project selects the cutoff.
+The dataset records which genes met it.
+
+### Update and verify
+
+1. Check nearby templates, renderers and executed copies. Reuse one when
+   the question, units and evidence match. Preserve a separate variant
+   when they differ. Keep selection, preparation, scoring and permutations upstream.
+2. Select the versioned project configuration (HOCON) by bucket key.
+   Capture its revision in the resolved configuration. Put shared fixes
+   in the template and study-specific interpretation in the project.
+3. Regenerate the dataset copy with the template’s cell structure.
+   Record the selectors, template and pipeline revisions, evidence keys
+   and original resolved configuration. Preserve earlier receipts.
+4. Check the evidence as described in
+   [Information Presentation](SKILL_INFORMATION_PRESENTATION.md#check-the-evidence-behind-the-explanation).
+   For multistage work, show the actual branches in a compact Mermaid
+   diagram. Keep definitions available in an expandable glossary.
+5. Execute in a fresh kernel against the selected evidence. Check rendered
+   values, units, links and provenance before replacing an earlier copy.
+   If evidence is unavailable, state what remains unverified.
+   For Windows handoffs, see [VS Code on WSL](#vs-code-on-wsl).
+
+### When a report groups observations
+
+With no grouping selected, pool all observations. Otherwise report only
+requested combinations, such as one age range and one study (a bin).
+Group the measurements themselves. Splitting a donor summary by age
+cannot recover age-specific distances from pooled cell measurements.
+
+Keep one report per selected bin. For larger families use `centroid_displacement/bins/bins_0001/`, `bins_0002/` and so on. Record dimensions, values, continuous boundaries, missingness, donor and cell support, representation, centroid definition and evidence lineage in `bins.md` beside them.
+
+Use the domain skill for scientific rules and
+[Antifragile Evolution](../architecture_skills/SKILL_ANTIFRAGILE_EVOLUTION.md)
+for recurring architectural failures.
 
 ## VS Code on WSL
 

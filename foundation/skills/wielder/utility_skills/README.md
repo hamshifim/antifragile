@@ -18,14 +18,17 @@ but they support many of those workflows.
   Chrome/Playwright MCP bridge setup and recovery.
 - [Monday MCP](SKILL_MONDAY_MCP.md): monday.com MCP registration, token
   bridging, validation, and failure recovery.
-- [Notebook Guidelines](SKILL_NOTEBOOK_GUIDELINES.md): interactive notebook
-  hygiene, cell layout, and execution standards.
+- [Clarity and Concision](SKILL_CLARITY_AND_CONCISION.md)
+  guides writing and editing so readers can see the reasoning, terms and baseline.
+- [Notebook Guidelines](SKILL_NOTEBOOK_GUIDELINES.md) covers
+  [reusable templates](SKILL_NOTEBOOK_GUIDELINES.md#reusable-templates),
+  study-specific copies, cell layout, execution and verification.
 - [Org Task Wielding](SKILL_ORG_TASK_WIELDING.md): task-management, messaging,
   documentation, diagramming, and organizational execution surfaces.
 - [Task Management White Paper](TASK_MANAGEMENT_WHITE_PAPER.md): goal lineage,
   task parcelling, ownership traceability, and asynchronous coordination
   doctrine.
-- [App Incorporation](SKILL_APP_INCORPORATION.md): copying, reviving, or adapting
+- [App Incorporation](../script_skills/SKILL_APP_INCORPORATION.md): copying, reviving, or adapting
   app/tool/model services while preserving config ownership and provenance.
 - [Capability Surface Extraction](SKILL_CAPABILITY_SURFACE_EXTRACTION.md):
   deriving honest operator-facing capability surfaces from apps, models,

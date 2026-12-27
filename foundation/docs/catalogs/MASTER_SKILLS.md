@@ -51,7 +51,7 @@ mitigations as described in Foundations.
 5.3. **[Functional Maximization](../../skills/wielder/utility_skills/SKILL_FUNCTIONAL_MAXIMIZATION.md)**
    *Scope:* Maximizing and auditing configurable tools, third-party models, services, and workflows for scenario coverage, advanced options, native output preservation, ecosystem boundaries, scientific honesty, fixture design, and inspectable knowledge extraction.
 
-5.4. **[App Incorporation](../../skills/wielder/utility_skills/SKILL_APP_INCORPORATION.md)**
+5.4. **[App Incorporation](../../skills/wielder/script_skills/SKILL_APP_INCORPORATION.md)**
    *Scope:* Incorporating, copying, reviving, or adapting an app/tool/model service from another repo or legacy codebase while preserving config ownership, ecosystem boundaries, fixtures, notebooks, and source provenance.
 
 6. **[Local Hybrid Dev Workflow](../../skills/wielder/script_skills/SKILL_LOCAL_HYBRID_DEV_WORKFLOW.md)**
@@ -81,10 +81,9 @@ mitigations as described in Foundations.
 10. **[Spark Scalable Validation Doctrine](../../skills/wielder/test_skills/SKILL_SPARK_SCALABLE_VALIDATION_GUIDELINES.md)**
    *Scope:* Spark-specific doctrine for treating unit, integration, system, and load execution as one configurable validation family driven by the same pipeline core, source/sink contracts, and pressure settings.
 
-11. **[Interactive Notebook Hygiene](../../skills/wielder/utility_skills/SKILL_NOTEBOOK_GUIDELINES.md)**
-
-    Related: [Notebook Catalog Organization](../../skills/wielder/utility_skills/SKILL_NOTEBOOK_CATALOG_ORGANIZATION.md) — stable overview, sparse harmonized inventory, source navigation and WSL notebook handoffs.
-   *Scope:* Banning multi-display DOM memory leaks, `# %%` script duality parsing, and the fundamental rejection of defensive error wrappers (`if not df.empty`) inside Jupyter analytical cells.
+11. **[Notebook Guidelines](../../skills/wielder/utility_skills/SKILL_NOTEBOOK_GUIDELINES.md)**
+    Covers [reusable templates](../../skills/wielder/utility_skills/SKILL_NOTEBOOK_GUIDELINES.md#reusable-templates), study-specific copies, cell structure, script conversion, execution and verification.
+    See [Notebook Catalog Organization](../../skills/wielder/utility_skills/SKILL_NOTEBOOK_CATALOG_ORGANIZATION.md) for inventory and navigation.
 
 12. **[Raw Data Ingestion Tiering](../../skills/wielder/data_skills/SKILL_DATA_INGESTION_GUIDELINES.md)**
    *Scope:* Separating reusable protocol, transient experiment metadata, and empirical measurements; hashing protocol drift; keeping audit leftovers distinct from raw data tiers.
@@ -105,7 +104,7 @@ mitigations as described in Foundations.
    *Scope:* Task ownership, necessary cross-repository changes, scope boundaries and proportional validation claims.
 
 17. **[Einstein Simplicity](../../skills/wielder/architecture_skills/SKILL_EINSTEIN_SIMPLICITY.md)**
-   *Scope:* Simplicity discipline for distributed orchestration: thin outer layers, boundary-local branching, responsible-layer ownership, convergence over coordination, and abstraction restraint.
+   *Scope:* Clear explanations with technical terms beside plain meanings, and simple distributed orchestration with explicit ownership.
 
 17.1. **[Wielder App Form](../../skills/wielder/architecture_skills/SKILL_WIELDER_APP_FORM.md)**
    *Scope:* Architectural form doctrine for Wielder apps as domain or subdomain functionality expressed into ecosystem phenotypes through modes, including service, Spark, ingestion, harmonization, materialization, aggregate reactive step mixes, source-transform-sink pipeline form, minimal app config, core ecosystem contracts, aggregated workflows, and thin surface wrappers.
@@ -137,8 +136,8 @@ mitigations as described in Foundations.
 25. **[Security Versioning Gate](../../skills/wielder/ops_skills/SKILL_SECURITY_VERSIONING.md)**
    *Scope:* Pre-commit security/versioning audit for reusable framework repositories, clean trunk baselines, and branch contamination cleanup.
 
-26. **[Concise Operator Communication](../../skills/wielder/agent_human_skills/SKILL_CONCISE_OPERATOR_COMMUNICATION.md)**
-   *Scope:* Short, informative, tangent-free operator answers for unfamiliar technical plans and security-sensitive decisions.
+26. **[Clarity and Concision](../../skills/wielder/utility_skills/SKILL_CLARITY_AND_CONCISION.md)**
+    Covers writing and revising explanations, [operator decisions](../../skills/wielder/utility_skills/SKILL_CLARITY_AND_CONCISION.md#operator-decisions), plan reviews and handoffs.
 
 27. **[Agent Partner Communication](../../skills/wielder/agent_human_skills/SKILL_AGENT_PARTNER_COMMUNICATION.md)**
    *Scope:* External stakeholder messages where an agent speaks as a named partner to a human operator, preserving attribution, clear review asks, and non-impersonating Slack/email/doc tone.

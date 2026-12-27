@@ -8,7 +8,7 @@ script mechanics in sibling specialist directories.
 
 - [Operator Alignment](SKILL_OPERATOR_ALIGNMENT.md): promote repeated operator
   corrections into durable docs, config, tests, glossary, or skills.
-- [Concise Operator Communication](SKILL_CONCISE_OPERATOR_COMMUNICATION.md):
+- [Clarity and Concision](../utility_skills/SKILL_CLARITY_AND_CONCISION.md#operator-decisions):
   short operator-facing explanations and approval asks.
 - [Grill Me](SKILL_GRILL_ME.md): one-question-at-a-time plan interrogation.
 - [Consulting Mode](SKILL_CONSULTING_MODE.md): provisional architecture

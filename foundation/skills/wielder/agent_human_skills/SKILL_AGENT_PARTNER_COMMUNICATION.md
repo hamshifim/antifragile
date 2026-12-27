@@ -9,7 +9,7 @@ Use this skill when an agent communicates with a stakeholder outside the active
 operator chat: Slack DMs, channel messages, email drafts, document comments,
 review requests, task handoffs, or similar organizational surfaces.
 
-This skill complements [Concise Operator Communication](SKILL_CONCISE_OPERATOR_COMMUNICATION.md)
+This skill complements [Clarity and Concision](../utility_skills/SKILL_CLARITY_AND_CONCISION.md#operator-decisions)
 and [Org Task Wielding](../utility_skills/SKILL_ORG_TASK_WIELDING.md). Use those skills for
 operator-facing brevity and platform/config routing; use this skill for the
 agent's external voice and attribution.

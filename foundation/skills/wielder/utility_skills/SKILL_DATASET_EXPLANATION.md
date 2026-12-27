@@ -7,6 +7,10 @@ description: Strongly recommended when describing a domain, dataset, plot or int
 The data owns its explanation. Put the meaning, purpose and evidence with the
 dataset so a new reader can understand it after the original software has gone.
 
+Use [Clarity and Concision](SKILL_CLARITY_AND_CONCISION.md) for wording
+and [Information Presentation](SKILL_INFORMATION_PRESENTATION.md) for evidence.
+Make the comparison and unit visible before a reader opens a tooltip.
+
 ## Introduce a domain in two layers
 
 Start with the enduring question that connects the datasets. Name the phenomena
@@ -25,6 +29,10 @@ and whole organisms even when today's catalog focuses on blood immune cells.
 
 Check both layers against the map preview, information panel and agent response.
 Can readers tell what the domain covers and what they can actually open?
+
+For follow-up questions, pair the direct answer with a small visual when
+it explains the result. Use the [question and evidence pattern](SKILL_INFORMATION_PRESENTATION.md#answer-a-follow-up-with-the-evidence-in-view)
+to separate observations, interpretations and requests for missing information.
 
 ## Seven questions for the author
 
@@ -118,7 +126,6 @@ apply and preserve the scientific context.
   coordinates. At the point of interpreting proximity, offer distance estimates
   and uncertainty to assess physical association.
 
-For layout and evidence presentation see [Information Presentation](SKILL_INFORMATION_PRESENTATION.md).
 
 ## Keep reuse local and shallow
 
