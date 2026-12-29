@@ -136,12 +136,21 @@ Examples:
 If a required config leaf is missing, the entrypoint should fail closed with a
 message that names the missing key and the expected context-pack location.
 
-## Notebook results
+## VS Code on WSL
 
-For a link-only request, return just the clickable notebook link.
-For a full workflow handoff with an executed WSL notebook, accompany its bucket and key with
-a direct [VS Code on WSL](../utility_skills/SKILL_NOTEBOOK_GUIDELINES.md#vs-code-on-wsl)
-link. The editor URI needs the resolved Linux path. Keep shell commands portable.
+Verify the distro and absolute Linux file path. For a link-only request, return one
+clickable Markdown link per file, labeled with its filename. Distinguish executed
+notebooks from templates. Encode path segments, preserving `wsl+`, slashes and `:1`.
+
+`[analysis notes.md](vscode://vscode-remote/wsl+Ubuntu/home/user/analysis%20notes.md:1)`
+
+Only on request or link failure, give the Windows fallback without `:1`.
+
+`code --reuse-window --file-uri 'vscode-remote://wsl+Ubuntu/home/user/analysis%20notes.md'`
+
+Keep dataset links relative and include the bucket and key in full handoffs.
+Leave security prompts enabled. Verify the editor title and WSL workspace before
+claiming the file opened.
 
 ## Plan, Apply, And Delete Handoffs
 

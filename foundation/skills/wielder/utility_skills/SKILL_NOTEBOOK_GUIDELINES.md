@@ -102,25 +102,4 @@ for recurring architectural failures.
 
 ## VS Code on WSL
 
-For a local Windows handoff, link directly to each requested executed notebook.
-Label templates separately. Verify the distro and absolute Linux file path.
-When the user asks for a link, reply with just the clickable Markdown link.
-For siblings, use one link per file with its exact filename as the label.
-Include a separate path or command only when requested or troubleshooting.
-Render this example without the surrounding backticks.
-
-`[Open review.ipynb in VS Code](vscode://vscode-remote/wsl+Ubuntu/home/user/path/review.ipynb:1)`
-
-Encode path segments, preserve the slashes and keep the final `:1`. VS Code
-can otherwise interpret the path as a folder. Avoid UNC and `file://` links.
-If chat blocks the protocol, provide the equivalent Windows command with
-the actual target and no line suffix.
-
-```powershell
-code --reuse-window --file-uri 'vscode-remote://wsl+Ubuntu/home/user/path/review.ipynb'
-```
-
-Keep workstation links in the handoff. Use portable relative links inside
-the dataset and retain the configured bucket and key for provenance.
-When testing, verify the notebook title and WSL workspace before claiming
-it opened. Leave VS Code security prompts enabled.
+Follow [Wielder Handoff](../script_skills/SKILL_WIELDER_HANDOFF.md#vs-code-on-wsl) for notebook and file links.
