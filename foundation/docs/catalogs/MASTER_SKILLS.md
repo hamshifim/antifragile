@@ -8,6 +8,9 @@ mitigations as described in Foundations.
 
 ## Defined Engineering Skills
 
+- **[Scientific Reporting](../../skills/wielder/utility_skills/SKILL_SCIENTIFIC_REPORTING.md)**
+  Full reports and scientific digests from the same verified notebooks, with visual and numerical checks.
+
 - **[Dataset Explanation](../../skills/wielder/utility_skills/SKILL_DATASET_EXPLANATION.md)**
   Strongly recommended for dataset introductions, expandable concepts and interpretation of plots.
 
