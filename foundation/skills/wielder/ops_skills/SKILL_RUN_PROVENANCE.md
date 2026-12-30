@@ -19,6 +19,12 @@ Allocate the next integer atomically for each configured app and study at execut
 
 For stage tier `dev`, uncommitted code is allowed. Log one warning per invocation and put the same warning and affected repositories in the saved resolved configuration. Preserve the base commits and identify changes where possible. A dirty tree alone must never prevent execution, reuse or validation. Agents may mention it once in passing. Do not prompt for a commit, repeat reminders or auto-commit. Other tiers keep their existing policies.
 
+## Preserve measurements before applying policy
+
+For analyses with adjustable decisions, record the population, search bounds, method, units, denominators, uncertainty and tool version. Preserve enough evidence for every evaluated candidate to replay the intended policy changes, including rejected candidates and ties. Distinguish untested candidates from measured failures. Document any irreversible exclusions at the producer.
+
+Give the measurements and the decision policy separate identities. Bind decisions to both, with acceptance or rejection reasons. Changing only a threshold must reuse compatible measurements. Prove it with two policies while raw input and the measurement engine are unavailable. If evidence is insufficient, identify the missing data and the earliest step that must run again. Verify compressed representations preserve the decisions and underlying measurements.
+
 ## Trace execution and reuse
 
 - Record parent and step IDs, attempt, action, start, finish, outcome, input and reference identities, checksums, seeds where applicable, output keys and validation. Preserve failed and interrupted attempts. A retry creates a new record linked to its predecessor.

@@ -17,6 +17,12 @@ Wielder configuration names enduring managed units as `apps`. A deployment is an
 
 ---
 
+## Tool defaults and study overrides
+
+Use the pinned tool version's documented defaults as the comparison baseline. Record effective values, including implicit defaults, alongside the resolved app configuration. Put intentional departures in the owning versioned configuration and allow explicit context overrides. Identify project-defined rules separately when the tool has no corresponding default.
+
+Separate search and measurement settings from downstream acceptance policy. Broaden collection when the extra evidence is needed and affordable. Check whether doing so changes ranking, competing matches or denominators before assuming a tighter filter can reproduce the baseline. Follow [measurement provenance](../ops_skills/SKILL_RUN_PROVENANCE.md#preserve-measurements-before-applying-policy).
+
 ## Part 1: The Resolving Configuration Ecology
 
 To support applications across local and distributed surfaces, Wielder combines

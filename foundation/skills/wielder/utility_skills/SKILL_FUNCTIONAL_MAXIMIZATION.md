@@ -94,6 +94,10 @@ ledger to expose anything not imported.
    should use the canonical plan/apply/test command only when the user asks to
    run it.
 
+## Adjustable decisions
+
+Identify the first point at which the tool drops evidence. Where users need to compare thresholds, preserve the measurements for all evaluated candidates before filtering. Quantify storage and runtime on representative inputs. Verify [policy replay](../ops_skills/SKILL_RUN_PROVENANCE.md#preserve-measurements-before-applying-policy) and compare broader searches with the pinned native baseline. A missing candidate cannot be recovered by relaxing a downstream threshold.
+
 ## Acceptance Shape
 
 Functional maximization is acceptable only when:
