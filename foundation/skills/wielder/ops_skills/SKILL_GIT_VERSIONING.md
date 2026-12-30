@@ -30,6 +30,8 @@ merge.
 - Do not use destructive git commands such as `git reset --hard`, `git checkout --`, or broad cleans unless the operator explicitly asks for that exact operation.
 - Work with dirty trees. Never revert user changes to make the commit easier.
 
+In `dev`, follow [Run provenance](SKILL_RUN_PROVENANCE.md) for uncommitted changes. Use one nonblocking warning. Do not nag, require a commit to proceed or commit without authorization. Record the actual image revision separately when running a previously built image.
+
 ## Coordinated Branch Parity
 
 When working inside a Wielder super-repo on a named feature branch, the active

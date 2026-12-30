@@ -12,6 +12,8 @@ surfaces, security, versioning, artifacts, workstations, images, and cleanup.
   runtime identities, cross-cloud credentials, and stage-tier naming.
 - [Security Versioning](SKILL_SECURITY_VERSIONING.md): pre-commit security and
   versioning gates for framework/doctrine repositories.
+- [Run provenance](SKILL_RUN_PROVENANCE.md) covers resolved configuration and execution evidence.
+
 - [Git Versioning](SKILL_GIT_VERSIONING.md): commit provenance,
   super-repo/submodule ordering, branch parity, and image/deploy version truth.
 - [Wielder Imager](SKILL_WIELDER_IMAGER.md): image staging sandboxes, Docker

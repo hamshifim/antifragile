@@ -428,6 +428,8 @@ The ecosystem layer owns the physical execution and storage expression:
 
 Spark is a phenotype for a source-transform-sink app. The same app may express as a local dataframe proof, a Spark job, a scheduled batch pipeline, a reactive consumer, a Kube `SparkApplication`, or a larger aggregated ecosystem workflow step.
 
+For standalone and composed steps, apply [Run provenance](../ops_skills/SKILL_RUN_PROVENANCE.md) at each execution boundary.
+
 ## Data Pipeline Instantiation
 
 A data/pipeline app has a different source-transform-sink implementation shape from a request/response service.

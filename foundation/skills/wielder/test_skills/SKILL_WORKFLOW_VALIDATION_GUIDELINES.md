@@ -21,6 +21,8 @@ created, exercised, observed, and torn down as one DAG-shaped wielder app. In
 development, testing, QA, and staging, that ephemerality is a feature, not a
 compromise.
 
+Check [Run provenance](../ops_skills/SKILL_RUN_PROVENANCE.md) on standalone, chained, resumed and failed paths.
+
 ## Core Principle
 
 A `<domain>_wielder` entrypoint that resolves topology, builds images, publishes

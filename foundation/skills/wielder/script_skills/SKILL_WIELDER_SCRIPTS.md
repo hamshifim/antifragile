@@ -3,6 +3,8 @@ name: Wielder Scripting & Evaluation Skills
 description: Core architectural patterns for writing `Wielder` orchestration and evaluation scripts, focusing on configuration boundaries, dependency inheritance, and physical formatting conventions.
 ---
 
+Apply [Run provenance](../ops_skills/SKILL_RUN_PROVENANCE.md) before dispatching execution, including standalone branches.
+
 [Use Wield Documentation](SKILL_WIELD_DOCUMENTATION.md) when script entrypoints
 need durable operator docs and test handoffs in a project `wield_docs/` tree.
 [Use Code Scope Extraction](../utility_skills/SKILL_CODE_SCOPE_EXTRACTION.md) before promoting

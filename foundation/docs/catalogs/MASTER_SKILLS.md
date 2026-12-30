@@ -18,6 +18,9 @@ mitigations as described in Foundations.
 1. **[Configuration & Datastore Lineage](../../skills/wielder/config_skills/SKILL_CONFIGURATION_GUIDELINES.md)**
    *Scope:* Wielder PyHocon constraint mapping, local environment sandboxing (`developer.conf`), explicit failure rules over protective exceptions, and `<run_uuid>` partition isolation parameters.
 
+- **[Run provenance](../../skills/wielder/ops_skills/SKILL_RUN_PROVENANCE.md)**
+  Preserve each execution's resolved configuration, code identity, dependencies and verified outputs.
+
 1.1. **[The Wieldering Way: Epigenetic Config Contracts](../../skills/wielder/config_skills/SKILL_EPIGENETIC_CONFIG_CONTRACTS.md)**
    *Scope:* The Wieldering Way for library/functionality contracts: callers provide versioned HOCON and reusable libraries validate strict typed models without descriptor synthesis, callbacks, defensive defaults, or hidden fallback config.
 

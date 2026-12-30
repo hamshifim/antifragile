@@ -3,6 +3,8 @@ description: Wielder configuration ownership, composition, precedence and operat
 ---
 
 [Read lifecycle scope guidelines](SKILL_LIFECYCLE_SCOPE_GUIDELINES.md) when deciding where a durable resource, ecosystem phenotype, app default, context override, or test fixture belongs.
+Follow [Run provenance](../ops_skills/SKILL_RUN_PROVENANCE.md) when retaining the effective configuration for a run.
+
 [Use the resolved config guide](../../../docs/configuration/RESOLVED_CONFIG.md) when a surprising value appears at runtime.
 [Read Strict FS Agnosticism](../data_skills/SKILL_STRICT_FS_AGNOSTICISM.md) when config names buckets, object keys, table keys, paths, URIs, mounts, artifact roots, or storage providers.
 [Read Unique Name Identity](../architecture_skills/SKILL_UNIQUE_NAME_IDENTITY.md) when config defines `project`, `unique_name`, image tags, artifact versions, resolved-conf roots, Terraform state names, Kubernetes resource names, or context-specific runtime siloing.

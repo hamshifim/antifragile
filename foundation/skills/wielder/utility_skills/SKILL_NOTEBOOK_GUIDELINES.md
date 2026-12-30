@@ -4,6 +4,8 @@ description: Create, reuse, execute and verify Jupyter notebooks, including stud
 
 # Notebook Guidelines
 
+Follow [Run provenance](../ops_skills/SKILL_RUN_PROVENANCE.md) to connect each notebook edition to its own execution and the inputs it reuses.
+
 Apply [Clarity and Concision](SKILL_CLARITY_AND_CONCISION.md) to the
 opening question and the text above each result.
 
