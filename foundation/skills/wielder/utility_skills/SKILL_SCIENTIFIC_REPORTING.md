@@ -5,18 +5,26 @@ description: Turn a verified scientific notebook edition into a full report and 
 
 # Scientific reporting
 
-Start with the approved reader guide, executed notebooks and their evidence receipt. Recover the most recent accepted full report and digest as visual references. Propose changes to the agreed terminology, layout, chart type or scope before applying them. Use [Notebook Guidelines](SKILL_NOTEBOOK_GUIDELINES.md), [Information Presentation](SKILL_INFORMATION_PRESENTATION.md), [Clarity and Concision](SKILL_CLARITY_AND_CONCISION.md) and [Run provenance](../ops_skills/SKILL_RUN_PROVENANCE.md).
+## Suggested editorial approach
 
-## One evidence edition
+A useful starting point is **reviewed notebooks → full report → digest**. The audience and the author’s preferences can change how much to carry forward.
 
-- Keep the rendering contract in version control. Use the study's report specification for chapter order, inclusion of figures and tables, printable alternatives to interactive controls, and the sources for each digest page. Record outstanding decisions separately. Never promote an unreviewed draft to an approved report.
-- Bind both outputs to the same saved edition. Verify source hashes, notebook order, execution and references before rendering. A display change should not rerun analysis. If a result is missing, identify the omission. Never silently substitute an older result or a zero.
-- Use the full report as the evidence record. Keep the reader's order, titles, definitions, methods, plots, tables, uncertainty, supporting links and limitations. Remove input code and navigation that only works inside a notebook. Render Mermaid diagrams in place. Preserve the complete values behind interactive tables in verified printable or companion files.
-- Derive the digest from that same evidence. Keep the approved visual selection, counts with units and denominators, and the limitations needed to interpret them. Use the original data behind a plot instead of extracting values from PDF text.
-- Name the population and measured quantity before interpretation. Define each unfamiliar term where it first matters. Distinguish measurements, estimates, proposed explanations and unresolved questions. Avoid repeating the numbers already visible in a table.
+- **Notebooks.** Consider keeping the analysis, definitions, figures and explanations together here. Improving an explanation at its source makes it easier to reuse.
+- **Full report.** Try selecting the material a reader needs in notebook order. Code, navigation and exploratory controls can usually stay in the notebooks. A linked companion table can preserve the detail behind an interactive view.
+- **Digest.** Start with the approved full report. Invite the author to choose pages, charts or individual passages. If a chart needs a definition, denominator or caveat from a different page, consider carrying it along. An extra page may serve readers better than smaller labels.
 
-## Delivery checks
+A shared renderer can keep typography, colours, tables and diagrams consistent. Consider saving the selection alongside the project in version control, using section names or figure labels so page numbers can change. Automation can reproduce those choices. When a shorter explanation, a new example or a different chart might help, a side-by-side preview gives the author a chance to weigh in.
 
-Write to a fresh directory. Record the source receipt, specification, renderer versions, output hashes and companion files. Check rendered text, row and figure counts, chapter destinations, citations, page boundaries and clipping. Inspect every page visually, including diagram labels and large tables. Verify any compressed or interactive alternatives against their source. Report omissions and which checks ran. Keep source data, local paths and private identifiers out of distribution unless explicitly in scope.
+## Evidence and review
 
-Apply the project reporting guide for domain-specific decisions. In Culture, bulk plasma RNA uses `biocontext-biochem/explore/transcriptomics/bulk/cfrna/REPORTING.md`.
+For a first-time reader, it often helps to name the population and measured quantity before interpreting the results. Distinguish observations, estimates, possible explanations and open questions.
+
+For reproducibility, consider recording the source edition, selection, renderer versions, file hashes and companion files. Comparing the rendered figures and measurements with their sources can catch drift. A visual pass can catch broken page boundaries, clipped diagrams and unreadable tables. Other useful checks include links, chapter destinations and whether the shorter version still supports its conclusions.
+
+Keep approval status and missing results explicit. Never silently substitute an older result or a zero. Keep private identifiers, local paths and source data out of distribution unless explicitly in scope.
+
+## Related guidance
+
+Use [Notebook Guidelines](SKILL_NOTEBOOK_GUIDELINES.md), [Information Presentation](SKILL_INFORMATION_PRESENTATION.md), [Clarity and Concision](SKILL_CLARITY_AND_CONCISION.md) and [Run provenance](../ops_skills/SKILL_RUN_PROVENANCE.md).
+
+For the plasma RNA example, see `biocontext-biochem/explore/transcriptomics/bulk/cfrna/REPORTING.md`. Study-specific selections live with the project.
