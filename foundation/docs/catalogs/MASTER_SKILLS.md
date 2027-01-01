@@ -121,6 +121,9 @@ mitigations as described in Foundations.
 18. **[Naming Doctrine](../../skills/wielder/utility_skills/SKILL_NAMING_GUIDELINES.md)**
    *Scope:* Cohesive names, visible side effects, consequential state distinctions and safe API renames.
 
+- **[Stage Execution](../../skills/wielder/architecture_skills/SKILL_STAGE_EXECUTION.md)**
+  Keep computations independent of scheduling and select bounded execution per ecosystem.
+
 19. **[Stepping Stone Parcelling Strategy](../../skills/wielder/architecture_skills/SKILL_PARCELLING_GUIDELINES.md)**
    *Scope:* Forbidding massive multi-file refactors and requiring incremental, test-gated stepping stones with explicit builder-to-skeptic handoff boundaries.
 

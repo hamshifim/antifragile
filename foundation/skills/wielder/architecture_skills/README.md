@@ -23,6 +23,7 @@ specific to configuration, scripting, testing, or agent/operator communication.
   runtime silo for Terraform, Kubernetes, images, Spark artifacts, resolved
   config, and materializations, including context-selected project identity and
   artifact/image epoch tags.
+- [Stage Execution](SKILL_STAGE_EXECUTION.md) separates computation and aggregation from ecosystem scheduling.
 - [Parcelling Guidelines](SKILL_PARCELLING_GUIDELINES.md): stepping-stone
   implementation parcels with independent validation gates.
 - [Antifragile Evolution](SKILL_ANTIFRAGILE_EVOLUTION.md): evolving operating

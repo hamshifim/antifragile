@@ -24,6 +24,8 @@ A Wielder app may run under one wrapper and invoke a child app under another wra
 
 Messaging contracts follow the same rule. A reusable service API such as Kafka topics and consumer groups belongs in the service/domain ecosystem; a broker endpoint, port-forward, or in-cluster vs host-local address belongs in the surface or wrapper runtime contract. Wrappers compose those two facts without teaching the domain which surface it is running on.
 
+For a pipeline with different worker or native thread budgets per step, see [Stage Execution](../architecture_skills/SKILL_STAGE_EXECUTION.md).
+
 ## Per-Service Hybrid Placement
 
 Hybrid wrapper ecosystems phenotype services individually. The wrapper is allowed to say "this service runs locally from source, that service runs as a Kubernetes Deployment, that workload runs as a Job, that table stage runs as Spark, and that dependency remains provider-managed" while preserving one shared domain contract.

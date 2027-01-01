@@ -1,40 +1,46 @@
 {
   "schema": "wielder.git_provenance.v1",
-  "created_at": "2026-10-25",
+  "created_at": "2027-01-01T12:22:35.270203+00:00",
   "operator": "Gideon",
   "agent": {
     "commit": true,
     "platform": "OpenAI Codex"
   },
   "scope": {
-    "super_repo": "/home/gideon/dev/culture",
-    "repository": "antifragile",
-    "branch": "feature/dockerize_pattern_walker/main",
-    "paths": [
-      "foundation/docs/papers/culture-is-all-you-need/README.md",
-      "foundation/docs/papers/culture-is-all-you-need/culture-is-all-you-need-2026-02-13.pdf",
-      "foundation/docs/papers/culture-is-all-you-need/culture-is-all-you-need-2026-02-13.txt",
-      "reports/git_provenance/report.json"
-    ]
-  },
-  "commits": [
-    {
-      "repo": "antifragile",
-      "sha": "self: commit containing this report",
-      "subject": "Archive latest Drive submission of Culture Is All You Need",
-      "kind": "submodule"
+    "super_repo": "culture",
+    "branch": "feature/fastq_analysis/main",
+    "submodules": [
+      {
+        "name": "antifragile",
+        "paths": [
+          "foundation/docs/catalogs/MASTER_SKILLS.md",
+          "foundation/skills/wielder/architecture_skills/README.md",
+          "foundation/skills/wielder/architecture_skills/SKILL_STAGE_EXECUTION.md",
+          "foundation/skills/wielder/config_skills/SKILL_ECOSYSTEM_GUIDELINES.md"
+        ]
+      }
+    ],
+    "modes": {
+      "stage_tier": "dev",
+      "ecosystem": "local_kind_cfrna"
     }
-  ],
+  },
   "audit": {
-    "summary": "Archive latest relevant Drive submission found (modified 2026-02-13), unchanged PDF export and complete extracted text. Read opening formal framework; checked 11-page PDF structure and cover rendering; recorded source and PDF checksum. No runtime changes.",
-    "uncommitted_leftovers": [],
-    "risks": ["Drive export not verified byte-identical to PhilArchive edition.", "Parent gitlink left uncommitted; no push requested."]
+    "summary": "Reviewed coordinated branches, scope, staged source, and whitespace. Study-specific report and local configuration excluded.",
+    "risks": [
+      "Full rerun not performed. Downstream configuration needs a new verified parcel receipt."
+    ]
   },
   "validation": [
     {
-      "command": "git diff --check -- README.md reports/git_provenance/report.json foundation/docs/papers/culture-is-all-you-need/README.md; JSON parse; PDF parse/render; SHA-256",
+      "command": "pytest, independent parcel replay, inspection plan",
       "result": "passed",
-      "notes": "Source text retains author whitespace; whitespace lint applies to repository-authored metadata, not the preserved extraction. PDF: 11 pages, 237132 bytes. SHA-256 recorded in paper README."
+      "notes": "94 existing tests, 16 preview regressions and 11 additional tests passed. Frozen 39 and 60 controls passed. Fresh parcel plan passed."
+    },
+    {
+      "command": "fresh downstream plan",
+      "result": "blocked",
+      "notes": "Previous parcel receipt missing"
     }
   ]
 }
